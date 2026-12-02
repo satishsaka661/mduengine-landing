@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>MDU Engine — Know if your ad data is ready before you scale</title>
-  <meta name="description" content="MDU Engine builds decision tools for performance marketers. MDU Readiness checks whether your Meta ad account's data is strong enough to trust automation, and reviews your campaigns for the fixes that matter most. Read-only. First check free." />
-  <meta property="og:title" content="MDU Engine — Know if your ad data is ready before you scale" />
-  <meta property="og:description" content="A read-only check of your Meta ad account: is the data ready for automation, and what should you fix first? First check free." />
+  <title>MDU Engine — See which ads bring customers, and call every lead in a minute</title>
+  <meta name="description" content="MDU Engine connects your Meta lead ads to what happens after the click: every lead sent to your sales team on WhatsApp, called within a minute, rated in one tap, and turned into cost per customer. Free during beta." />
+  <meta property="og:title" content="MDU Engine — See which ads bring customers" />
+  <meta property="og:description" content="Every lead called within a minute, rated in one tap, and turned into cost per customer. For businesses and agencies running Meta lead ads. Free during beta." />
   <meta property="og:url" content="https://mduengine.com" />
   <meta property="og:type" content="website" />
   <!-- Google Analytics -->
@@ -87,7 +87,7 @@
     /* Hero */
     .hero{ padding:72px 0 88px; }
     .hero-grid{ display:grid; grid-template-columns:1.05fr 0.95fr; gap:56px; align-items:center; }
-    .hero h1{ max-width:12ch; }
+    .hero h1{ max-width:17ch; }
     .hero .lead{ margin-top:24px; }
     .hero-actions{ display:flex; gap:12px; flex-wrap:wrap; margin-top:32px; }
     .hero-assure{ margin-top:22px; display:flex; flex-wrap:wrap; gap:8px 22px; color:var(--muted); font-size:15px; }
@@ -185,6 +185,8 @@
     /* Pricing */
     .pricing{ background:rgba(18,26,42,.35); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
     .price-grid{ display:grid; grid-template-columns:repeat(4, 1fr); gap:16px; }
+    .price-grid.three{ grid-template-columns:repeat(3, 1fr); }
+    @media (max-width:960px){ .price-grid.three{ grid-template-columns:1fr; } }
     .plan{ background:var(--paper-2); border:1px solid var(--line); border-radius:var(--radius-lg); padding:28px; display:flex; flex-direction:column; }
     .plan.pop{ border:2px solid var(--brand); }
     .plan-name{ font-weight:600; font-size:16px; }
@@ -270,12 +272,12 @@
   <div class="wrap nav">
     <a class="logo" href="#top" aria-label="MDU Engine home">MDU Engine</a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#products">Products</a>
-      <a href="#sample">Sample report</a>
+      <a href="#products">Product</a>
+      <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
-      <a class="btn btn-primary" href="https://readiness.mduengine.com" target="_blank" rel="noopener">Run a free check</a>
+      <a class="btn btn-primary" href="https://readiness.mduengine.com/leads" target="_blank" rel="noopener">Start free</a>
     </nav>
   </div>
 </header>
@@ -286,35 +288,35 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <h1>Know if your ad data is ready before you scale.</h1>
-        <p class="lead">Automated campaigns learn from your conversion data. When that data is thin, unstable or broken, more budget just buys more noise. MDU Readiness reads your Meta ad account and tells you, in plain words, whether to trust it and what to fix first.</p>
+        <h1>See which ads bring customers, and call every lead in a minute.</h1>
+        <p class="lead">Your dashboard shows cost per lead. MDU Engine follows every Meta lead after the click: it goes to your salesperson on WhatsApp, gets a call within a minute, is rated in one tap, and adds up to the number that matters, <b>cost per customer</b>.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://readiness.mduengine.com" target="_blank" rel="noopener">Run a free check</a>
-          <a class="btn btn-secondary" href="#sample">See a sample report</a>
+          <a class="btn btn-primary" href="https://readiness.mduengine.com/leads" target="_blank" rel="noopener">Start free</a>
+          <a class="btn btn-secondary" href="https://readiness.mduengine.com" target="_blank" rel="noopener">Check my ad account</a>
         </div>
         <div class="hero-assure">
-          <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Read-only access</span>
-          <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>First check free</span>
-          <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Result in about 30 seconds</span>
+          <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Free during beta</span>
+          <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Works on WhatsApp, no CRM to learn</span>
+          <span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Read-only access to your ads</span>
         </div>
       </div>
 
       <figure style="margin:0">
-        <div class="readout" role="img" aria-label="Example readiness result: verdict Hold, with four signal scores and the top fix">
+        <div class="readout" role="img" aria-label="Example Monday summary: 142 leads, 38 good, 9 customers, cost per customer 2,310 rupees, 6,840 rupees leaked">
           <div class="readout-top">
-            <div class="readout-acct"><strong>Example store, Meta Ads</strong>Last 30 days, judged on purchases</div>
-            <div class="verdict">Hold<small>Readiness verdict</small></div>
+            <div class="readout-acct"><strong>Monday summary on WhatsApp</strong>Example business, last 30 days</div>
+            <div class="verdict" style="color:#7BE6B8">₹2,310<small>Cost per customer</small></div>
           </div>
-          <p class="readout-reason">38 purchases a week. Automation needs about 50 to learn reliably, and 3 days had real traffic but no recorded sales.</p>
+          <p class="readout-reason">Meta says leads cost ₹146. Only 38 of 142 were worth a call, and 9 became customers.</p>
           <div class="meters">
-            <div class="meter"><span class="meter-name">Sufficiency</span><span class="meter-bar"><i style="width:76%;background:var(--hold)"></i></span><span class="meter-val">38/wk</span></div>
-            <div class="meter"><span class="meter-name">Stability</span><span class="meter-bar"><i style="width:81%;background:var(--ready)"></i></span><span class="meter-val">0.81</span></div>
-            <div class="meter"><span class="meter-name">Consistency</span><span class="meter-bar"><i style="width:62%;background:var(--hold)"></i></span><span class="meter-val">0.62</span></div>
-            <div class="meter"><span class="meter-name">Downside</span><span class="meter-bar"><i style="width:88%;background:var(--ready)"></i></span><span class="meter-val">0.88</span></div>
+            <div class="meter"><span class="meter-name">Leads</span><span class="meter-bar"><i style="width:100%;background:var(--brand)"></i></span><span class="meter-val">142</span></div>
+            <div class="meter"><span class="meter-name">Good leads</span><span class="meter-bar"><i style="width:27%;background:var(--hold)"></i></span><span class="meter-val">38</span></div>
+            <div class="meter"><span class="meter-name">Customers</span><span class="meter-bar"><i style="width:6%;background:var(--ready)"></i></span><span class="meter-val">9</span></div>
+            <div class="meter"><span class="meter-name">Called in 5 min</span><span class="meter-bar"><i style="width:91%;background:var(--ready)"></i></span><span class="meter-val">91%</span></div>
           </div>
-          <div class="readout-fix"><b>Fix first: check your purchase tracking</b><span>Clicks kept coming on 3 days with zero purchases. That usually means the Pixel or Conversions API stopped firing.</span></div>
+          <div class="readout-fix"><b>Money leaked: ₹6,840</b><span>Spent on junk leads from one open-targeting ad set. Fix: pause it and move the budget to the lookalike that brings buyers.</span></div>
         </div>
-        <figcaption class="readout-caption">Example result with sample numbers</figcaption>
+        <figcaption class="readout-caption">Example with sample numbers</figcaption>
       </figure>
     </div>
   </section>
@@ -337,24 +339,24 @@
   <section>
     <div class="wrap">
       <div class="section-head">
-        <h2>Most wasted ad spend starts with data that wasn't ready.</h2>
-        <p class="lead">Advantage+ and broad targeting optimise toward whatever signal you give them. These are the three ways that signal goes wrong, and MDU Readiness checks for each.</p>
+        <h2>Cheap leads are not cheap customers.</h2>
+        <p class="lead">Ad tools judge campaigns by Meta's cost per lead. The money is won or lost after the click, where no ad tool looks.</p>
       </div>
       <div class="problem-grid">
         <div class="problem">
-          <div class="sig" style="background:var(--hold)"></div>
-          <h3>Too few conversions</h3>
-          <p>Below roughly 50 conversions a week, the algorithm keeps guessing. Scaling budget at that point mostly scales the guessing.</p>
+          <div class="sig" style="background:var(--block)"></div>
+          <h3>Junk that looks like success</h3>
+          <p>Fake numbers, duplicates and people who never meant to buy make a campaign look cheap. Budget flows to it, and sales gets nothing to close.</p>
         </div>
         <div class="problem">
-          <div class="sig" style="background:var(--block)"></div>
-          <h3>Tracking that quietly breaks</h3>
-          <p>A Pixel or Conversions API that stops firing for a few days looks like bad performance, and the algorithm learns the wrong lesson.</p>
+          <div class="sig" style="background:var(--hold)"></div>
+          <h3>Leads that wait hours for a call</h3>
+          <p>In one study of 114 companies, the average phone response took over 14 hours. By then the lead has called someone else.</p>
         </div>
         <div class="problem">
           <div class="sig" style="background:var(--brand)"></div>
-          <h3>Results spread too thin</h3>
-          <p>Enough conversions in total, split across so many ad sets that none of them ever leaves the learning phase.</p>
+          <h3>Nobody tells the ads what worked</h3>
+          <p>Sales knows which leads bought. The ad account never learns it, so it keeps finding more of the wrong people.</p>
         </div>
       </div>
     </div>
@@ -364,55 +366,46 @@
   <section class="products" id="products">
     <div class="wrap">
       <div class="section-head">
-        <h2>Two tools, one rule: don't act on data that isn't ready.</h2>
-        <p class="lead">Use Readiness before you hand budget to automation. Use the Decision Engine when you're deciding what to do with budget you already spend.</p>
+        <h2>One system, from ad to customer.</h2>
+        <p class="lead">MDU Leads handles every lead the moment it arrives. MDU Readiness reads your ad account and joins the two, so every decision is made on customers, not clicks.</p>
       </div>
       <div class="product-grid">
         <article class="product primary">
-          <span class="product-status">Live for Meta Ads</span>
-          <h3>MDU Readiness</h3>
-          <p class="q">Is my account ready to trust automation, and what should I fix first?</p>
-          <div class="product-parts">
-            <div class="part">
-              <h4>Readiness check</h4>
-              <p>A verdict of Ready, Hold, Not ready or Not enough data, scored on four signals: conversion volume, day-to-day stability, tracking gaps, and how much spend sat on unreliable days.</p>
-            </div>
-            <div class="part">
-              <h4>Campaign review</h4>
-              <p>Compares your last 7 days with the 28 before, against your own history. Finds where the funnel broke, which ads are wearing out, which ones spend without results, and ranks the fixes by the money they affect.</p>
-            </div>
-          </div>
+          <span class="product-status">Live for Meta lead ads</span>
+          <h3>MDU Leads</h3>
+          <p class="q">Is every lead called fast, and which ads bring buyers?</p>
           <ul>
-            <li>Judged on your real goal: purchases, leads or registrations</li>
-            <li>Read-only. Nothing in your account is ever changed</li>
-            <li>Delete your connection and data at any time</li>
+            <li>New lead goes to your salesperson on WhatsApp within seconds, in turn</li>
+            <li>Instant call connect: their phone rings and they're put through to the lead</li>
+            <li>One-tap rating: Interested, Not reachable, Junk or Booked, plus the deal amount</li>
+            <li>Junk detection: fake numbers, duplicates and fake names flagged on arrival</li>
+            <li>Missed-lead reminder to the owner when nobody follows up</li>
+            <li>Monday summary on WhatsApp: customers, cost per customer, money leaked, the one thing to do</li>
           </ul>
           <div class="product-foot">
-            <a class="btn btn-primary" href="https://readiness.mduengine.com" target="_blank" rel="noopener">Run a free check</a>
-            <span class="price-note">First check free. Campaign review is free during beta.</span>
+            <a class="btn btn-primary" href="https://readiness.mduengine.com/leads" target="_blank" rel="noopener">Start free</a>
+            <span class="price-note">Free during beta. Calls billed at cost.</span>
           </div>
         </article>
 
         <article class="product">
-          <span class="product-status">Live for Meta and Google Ads exports</span>
-          <h3>MDU Decision Engine</h3>
-          <p class="q">Should I scale this, hold it, reduce it, or stop?</p>
+          <span class="product-status">Live for Meta Ads</span>
+          <h3>MDU Readiness</h3>
+          <p class="q">Is my ad account ready to scale, and what should I fix first?</p>
           <ul>
-            <li>Upload a Meta or Google Ads export</li>
-            <li>Checks the data window is decision-ready first</li>
-            <li>Returns Scale, Hold, Reduce or Block, with the reasoning and guardrails used</li>
-            <li>Blocks unsafe moves instead of guessing</li>
-            <li>Keeps an audit snapshot of every run</li>
+            <li>Readiness verdict before you trust automation with more budget</li>
+            <li>Campaign review: what broke, what's wearing out, ranked by money</li>
+            <li>True cost per lead: cost per good lead and per customer, by campaign, ad set and ad</li>
+            <li>MDU AI: ask your account a question in plain words</li>
+            <li>Weekly client report, emailed every Monday, in 5 languages</li>
           </ul>
           <div class="product-foot">
-            <a class="btn btn-secondary" href="https://app.mduengine.com" target="_blank" rel="noopener">Open Decision Engine</a>
-            <div class="doc-links">
-              <a href="/assets/MDU_How_It_Works_v1.pdf" target="_blank" rel="noopener">How it works (PDF)</a>
-              <a href="/assets/MDU_Audit_Sample_v1.pdf" target="_blank" rel="noopener">Sample audit (PDF)</a>
-            </div>
+            <a class="btn btn-secondary" href="https://readiness.mduengine.com" target="_blank" rel="noopener">Check my ad account</a>
+            <span class="price-note">First check free. Read-only.</span>
           </div>
         </article>
       </div>
+      <p class="sample-note" style="margin-top:20px">Working from ad exports? <a href="https://app.mduengine.com" target="_blank" rel="noopener">MDU Decision Engine</a> returns Scale, Hold, Reduce or Block for Meta and Google Ads exports.</p>
     </div>
   </section>
 
@@ -452,23 +445,23 @@
   <section id="how">
     <div class="wrap">
       <div class="section-head">
-        <h2>From login to answer in under a minute</h2>
+        <h2>Set up in three steps, about ten minutes</h2>
       </div>
       <div class="steps">
         <div class="step">
           <div class="step-n">1</div>
-          <h3>Connect with Meta</h3>
-          <p>Log in with Facebook and choose an ad account. We ask only for permission to read reports, so nothing can be changed.</p>
+          <h3>Connect your Page and ad account</h3>
+          <p>Log in with Facebook and choose the Page that runs your lead forms and the ad account behind it. New leads start arriving right away.</p>
         </div>
         <div class="step">
           <div class="step-n">2</div>
-          <h3>We read the signal</h3>
-          <p>Daily spend, clicks and conversions are scored, ad sets and ads are compared with your own recent history.</p>
+          <h3>Add your sales team</h3>
+          <p>Add each salesperson's WhatsApp number. Leads go to them in turn, and calling hours keep nights and Sundays quiet.</p>
         </div>
         <div class="step">
           <div class="step-n">3</div>
-          <h3>You get the answer</h3>
-          <p>A verdict, the reason behind it and the fixes in order. Every decision stays yours: we only advise.</p>
+          <h3>Leads become customers you can count</h3>
+          <p>Every lead is called, rated and valued. You see cost per customer by campaign, and every Monday you get the one thing to fix.</p>
         </div>
       </div>
     </div>
@@ -478,43 +471,36 @@
   <section class="pricing" id="pricing">
     <div class="wrap">
       <div class="section-head">
-        <h2>Pay per check, no subscription</h2>
-        <p class="lead">Start with a free check. Buy a pack when you want to check again or check more accounts.</p>
+        <h2>Free during beta</h2>
+        <p class="lead">Everything is free while we're in beta. These are the planned prices after launch; beta users get early notice and a founder discount.</p>
       </div>
-      <div class="price-grid">
-        <div class="plan">
-          <div class="plan-name">First check</div>
-          <div class="plan-price">Free</div>
-          <div class="plan-unit">1 readiness check</div>
-          <div class="plan-each">No card needed</div>
-          <a class="btn btn-primary" href="https://readiness.mduengine.com" target="_blank" rel="noopener">Run a free check</a>
-        </div>
+      <div class="price-grid three">
         <div class="plan">
           <div class="plan-name">Starter</div>
-          <div class="plan-price">$19</div>
-          <div class="plan-unit">3 checks</div>
-          <div class="plan-each">About $6.33 per check</div>
-          <a class="btn btn-secondary" href="https://readiness.mduengine.com/#pricingSection" target="_blank" rel="noopener">Get Starter</a>
+          <div class="plan-price">₹1,999</div>
+          <div class="plan-unit">per month · €29 in Europe</div>
+          <div class="plan-each">One business, one Page. MDU Leads, call connect, junk check, Monday summary</div>
+          <a class="btn btn-secondary" href="https://readiness.mduengine.com/leads" target="_blank" rel="noopener">Start free</a>
         </div>
         <div class="plan pop">
-          <span class="plan-tag">Best for regular checks</span>
+          <span class="plan-tag">Most businesses</span>
           <div class="plan-name">Growth</div>
-          <div class="plan-price">$49</div>
-          <div class="plan-unit">10 checks</div>
-          <div class="plan-each">$4.90 per check</div>
-          <a class="btn btn-primary" href="https://readiness.mduengine.com/#pricingSection" target="_blank" rel="noopener">Get Growth</a>
+          <div class="plan-price">₹4,999</div>
+          <div class="plan-unit">per month · €79 in Europe</div>
+          <div class="plan-each">Everything in Starter, plus cost per customer, MDU AI and 3 ad accounts</div>
+          <a class="btn btn-primary" href="https://readiness.mduengine.com/leads" target="_blank" rel="noopener">Start free</a>
         </div>
         <div class="plan">
           <div class="plan-name">Agency</div>
-          <div class="plan-price">$149</div>
-          <div class="plan-unit">40 checks</div>
-          <div class="plan-each">About $3.73 per check</div>
-          <a class="btn btn-secondary" href="https://readiness.mduengine.com/#pricingSection" target="_blank" rel="noopener">Get Agency</a>
+          <div class="plan-price">₹14,999</div>
+          <div class="plan-unit">per month · €249 in Europe</div>
+          <div class="plan-each">Up to 15 clients, weekly client reports with your name, all features</div>
+          <a class="btn btn-secondary" href="mailto:satish@mduengine.com?subject=MDU%20Engine%20agency%20pilot">Talk about a pilot</a>
         </div>
       </div>
       <div class="price-notes">
-        <p>Checks that don't have enough data to judge are never charged. Campaign review is free during beta.</p>
-        <p>Prices in US dollars. Payments are handled by Paddle, which adds local tax where it applies.</p>
+        <p>Calls are billed at the calling provider's cost. Readiness check packs (from $19) stay available for one-off ad account checks.</p>
+        <p>Planned prices, shown so you know what to expect; nothing is charged during beta.</p>
       </div>
     </div>
   </section>
@@ -601,28 +587,28 @@
       </div>
       <div>
         <details>
-          <summary>Can MDU Readiness change my campaigns or spend money?</summary>
-          <p>No. It asks Meta only for read-only access (ads_read) to reports. It can't create, edit or pause ads, change budgets or spend anything.</p>
+          <summary>Can MDU Engine change my campaigns or spend money?</summary>
+          <p>No. We ask Meta only for read-only access to your ad reports. We can't create, edit or pause ads, change budgets or spend anything.</p>
         </details>
         <details>
-          <summary>What data do you read, and what do you keep?</summary>
-          <p>Spend, impressions, clicks and conversions for the ad accounts you choose. We keep your connection and your account usage so you can run checks; the report data is used only to produce your result. We never sell or share it.</p>
+          <summary>Do my salespeople need to learn new software?</summary>
+          <p>No. They get each lead on WhatsApp and rate it with one tap: Interested, Not reachable, Junk or Booked. Owners and marketers use the web page; the team doesn't have to.</p>
         </details>
         <details>
-          <summary>How do I delete my data?</summary>
-          <p>Use "Delete my data" in the tool, or follow the steps on the <a href="https://readiness.mduengine.com/data-deletion" target="_blank" rel="noopener">data deletion page</a>. It removes your connection, ad account access and account record.</p>
+          <summary>How does instant call connect work?</summary>
+          <p>When a lead arrives within your calling hours, your salesperson's phone rings, they hear the lead's name and campaign, and they're connected to the lead. No answer means two more tries, ten minutes apart. Calls are not recorded.</p>
         </details>
         <details>
-          <summary>What if my account doesn't have enough data?</summary>
-          <p>You get a "Not enough data" result with what's missing, and that check isn't charged. A fair verdict needs at least 14 days with ads running.</p>
+          <summary>What happens to my leads' data?</summary>
+          <p>It's stored privately so you can follow up and measure results. We never sell or share it, and never use it to train AI. You can delete everything at any time on the <a href="https://readiness.mduengine.com/data-deletion" target="_blank" rel="noopener">data deletion page</a>.</p>
         </details>
         <details>
-          <summary>Which ad platforms do you support?</summary>
-          <p>MDU Readiness works with Meta Ads today; Google Ads support is next. The Decision Engine already works with Meta and Google Ads exports.</p>
+          <summary>Is it for India only?</summary>
+          <p>No. It works in any country where WhatsApp and Meta lead ads work, with prices in rupees and euros and client reports in English, German, Dutch, French and Spanish.</p>
         </details>
         <details>
           <summary>Is this for agencies too?</summary>
-          <p>Yes. Connect any ad accounts your login can access and check each one. The Agency pack gives 40 checks.</p>
+          <p>Yes. Connect each client's Page and ad account, and send every client a weekly report with your agency's name on it, automatically every Monday.</p>
         </details>
       </div>
     </div>
@@ -633,12 +619,12 @@
     <div class="wrap">
       <div class="final-box">
         <div>
-          <h2>Check your account before your next budget increase.</h2>
-          <p>Free, read-only, about 30 seconds. If you run ads for clients and want to pilot it across accounts, get in touch.</p>
+          <h2>Stop paying for leads nobody calls.</h2>
+          <p>Free during beta, set up in about ten minutes. If you run lead ads for clients and want to pilot it across accounts, get in touch.</p>
         </div>
         <div class="final-actions">
-          <a class="btn btn-light" href="https://readiness.mduengine.com" target="_blank" rel="noopener">Run a free check</a>
-          <a class="btn btn-outline-light" href="mailto:satish@mduengine.com?subject=MDU%20Readiness%20pilot">Talk about a pilot</a>
+          <a class="btn btn-light" href="https://readiness.mduengine.com/leads" target="_blank" rel="noopener">Start free</a>
+          <a class="btn btn-outline-light" href="mailto:satish@mduengine.com?subject=MDU%20Engine%20pilot">Talk about a pilot</a>
           <p class="contact-lines"><a href="mailto:satish@mduengine.com">satish@mduengine.com</a></p>
         </div>
       </div>
@@ -652,6 +638,7 @@
     <div class="foot-grid">
       <a class="logo" href="#top">MDU Engine</a>
       <nav class="foot-links" aria-label="Footer">
+        <a href="https://readiness.mduengine.com/leads" target="_blank" rel="noopener">MDU Leads</a>
         <a href="https://readiness.mduengine.com" target="_blank" rel="noopener">MDU Readiness</a>
         <a href="https://app.mduengine.com" target="_blank" rel="noopener">Decision Engine</a>
         <a href="https://readiness.mduengine.com/privacy" target="_blank" rel="noopener">Privacy</a>
